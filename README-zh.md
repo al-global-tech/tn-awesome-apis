@@ -215,6 +215,8 @@
 + [Diffbot](https://www.diffbot.com/dev/docs/) - Diffbot 平台利用 AI, 计算机视觉, 机器学习和自然语言处理的组合, 自动从网页(如文本, 图像, 视频, 产品信息和评论)提取数据.
 + [Google Cloud Prediction](https://cloud.google.com/prediction/docs/) - Google Cloud Prediction API 提供了一个 RESTful API 来构建机器学习模型. Prediction 的基于云的机器学习工具可以帮助你分析数据, 为你的应用程序添加各种功能, 如客户情绪分析, 垃圾邮件检测, 推荐系统等.
 + [IBM Watson](https://developer.ibm.com/watson/) - 允许开发人员构建利用机器学习技术的应用程序, 如自然语言处理, 计算机视觉和预测.
++ [IBM Watson](https://developer.ibm.com/watson/) - 允许开发人员构建利用机器学习技术的应用程序, 如自然语言处理, 计算机视觉和预测.
++ [MartLLM](https://martllm.com/docs/quickstart) - 一个兼容 OpenAI 与 Anthropic 的 API, 覆盖多家供应商的 1400+ 个对话、图像、视频、语音和音乐模型, 并提供每个模型的实时单次调用价格与供智能体使用的 MCP 端点.
 + [Microsoft Azure Machine Learning](https://azure.microsoft.com/en-us/services/cognitive-services/) - Microsoft Azure 机器学习平台提供自然语言处理, 推荐引擎, 模式识别, 计算机视觉和预测建模等功能.
 
 ### 地图
