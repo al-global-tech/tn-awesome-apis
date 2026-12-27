@@ -233,6 +233,7 @@ English | [中文](README-zh.md)
 + [IBM Watson](https://developer.ibm.com/watson/) - Allow developers to build applications that utilize machine learning technologies such as natural language processing, computer vision, and prediction.
 + [MartLLM](https://martllm.com/docs/quickstart) - One OpenAI- and Anthropic-compatible API over 1,400+ chat, image, video, speech and music models from many sellers, with the live price per call for each model and an MCP endpoint for agents.
 + [Microsoft Azure Machine Learning](https://azure.microsoft.com/en-us/services/cognitive-services/) - The Microsoft Azure Machine Learning platform provides capabilities such as natural language processing, recommendation engine, pattern recognition, computer vision, and predictive modeling.
++ [MartLLM](https://martllm.com/) - An API marketplace for text, image, video and audio models: one OpenAI-compatible key, each request billed at the seller offer that serves it.
 
 ### Maps
 + [Amap](http://lbs.amap.com/) - Access to Amap's web APIs.(**Missing English Docs**)
